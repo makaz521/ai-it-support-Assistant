@@ -1,0 +1,31 @@
+IT SUPPORT KNOWLEDGE BASE
+
+PASSWORD RESET
+If a user forgets their Windows password, first verify the user's identity according to company policy. If the account is managed through Active Directory, reset the password using the approved administrative procedure. Ask the user to sign in again and confirm that the issue is resolved.
+
+ACCOUNT LOCKOUT
+A Windows account may become locked after multiple failed login attempts. Verify the user's identity, check the account status in Active Directory, unlock the account if authorized, and investigate repeated failed attempts if necessary.
+
+INTERNET CONNECTION
+When a user reports no internet connection, first check whether the problem affects one device or multiple users. Check the network cable or Wi-Fi connection, verify the IP address, test connectivity using ping, and check whether DNS resolution is working. If multiple users are affected, escalate as a possible network infrastructure issue.
+
+SLOW COMPUTER
+For a slow computer, check CPU, memory, and disk utilization. Review running applications and startup programs. Check available disk space, apply approved updates, and run an endpoint security scan if required.
+
+PRINTER NOT WORKING
+Check that the printer is powered on and connected to the network. Verify that the correct printer is selected. Check the print queue and restart the print spooler if appropriate. If the printer is shared, verify network connectivity to the print server.
+
+VPN PROBLEM
+If a user cannot connect to the corporate VPN, verify internet connectivity first. Confirm that the user has the correct VPN client and credentials. Check whether the account is locked or expired and verify that the VPN service is available. Escalate authentication or firewall-related issues when necessary.
+
+SECURITY INCIDENT
+If a user reports suspicious activity, phishing, malware, or unauthorized access, record the incident details and follow the organization's incident response procedure. Do not delete evidence unless instructed. Escalate suspected security incidents to the appropriate security or SOC team.
+
+PHISHING EMAIL
+If a user receives a suspicious email, advise them not to click links, open unexpected attachments, or provide credentials. Report the message using the organization's approved reporting process. If the user already clicked a link or entered credentials, escalate the incident immediately.
+
+SOFTWARE INSTALLATION
+Only install software that is approved by the organization. Verify the software source and licensing requirements. Follow the organization's change-management or software deployment process where applicable.
+
+IT SUPPORT ESCALATION
+Escalate an incident when it is outside the support team's authorization, requires privileged access, affects multiple users or critical systems, presents a security risk, or cannot be resolved using documented procedures.
